@@ -25,7 +25,7 @@ public class MainActivity extends AppCompatActivity {
         spinnerType = findViewById(R.id.spinnerType);
         checkIntense = findViewById(R.id.checkIntense);
 
-        String[] types = {"Siłowy", "Cardio", "Stretching"};
+        String[] types = {"Siłowy", "Cardio", "Stretching","Pilates"};
         ArrayAdapter<String> adapter = new ArrayAdapter<>(
                 this,
                 android.R.layout.simple_spinner_item,
