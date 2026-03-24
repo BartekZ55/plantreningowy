@@ -1,0 +1,1 @@
+Plan Treningowy - aplikacja androida
