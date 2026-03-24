@@ -1,0 +1,27 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>Życie</title>
+</head>
+<body>
+<form action="zadanie04.php" method="post">
+	<h1>Wybór numeru od 1-6</h1>
+    <input type="number" name="pole_1" placeholder="Liczba"/></br>
+</form>
+ <?php
+	error_reporting(0);
+	$zycie = $_POST['pole_1'];
+
+	echo "<h3> Wybrałeś okres z życia: $zycie</h3>";
+	echo "<h4><font color= \"blue\">";
+	if ($zycie <=1) {
+		echo "<font color= \"red\"> Narodziny</font> <br>"; 
+		}
+	else if ($zycie <= 2) {
+		echo " 18-nastka <br>";
+		}
+		else if ($zycie <= 3) {
+		echo " ślub<br>";
+		}		
+	else if ($zycie <= 4 ) {
+			echo " emerytura<

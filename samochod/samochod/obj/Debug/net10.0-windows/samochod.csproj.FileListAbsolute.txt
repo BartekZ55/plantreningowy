@@ -1,0 +1,4 @@
+S:\desktopowe\samochod\samochod\obj\Debug\net10.0-windows\MainWindow.g.cs
+S:\desktopowe\samochod\samochod\obj\Debug\net10.0-windows\App.g.cs
+S:\desktopowe\samochod\samochod\obj\Debug\net10.0-windows\samochod_MarkupCompile.cache
+S:\desktopowe\samochod\samochod\obj\Debug\net10.0-windows\samochod_MarkupCompile.lref

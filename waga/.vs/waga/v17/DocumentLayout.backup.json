@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\desktopowe\\waga\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80240F10-B972-4347-B677-A8A4A39A0C35}|waga\\waga.csproj|s:\\desktopowe\\waga\\waga\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{80240F10-B972-4347-B677-A8A4A39A0C35}|waga\\waga.csproj|solutionrelative:waga\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80240F10-B972-4347-B677-A8A4A39A0C35}|waga\\waga.csproj|s:\\desktopowe\\waga\\waga\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80240F10-B972-4347-B677-A8A4A39A0C35}|waga\\waga.csproj|solutionrelative:waga\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80240F10-B972-4347-B677-A8A4A39A0C35}|waga\\waga.csproj|s:\\desktopowe\\waga\\waga\\oblicz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80240F10-B972-4347-B677-A8A4A39A0C35}|waga\\waga.csproj|solutionrelative:waga\\oblicz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "S:\\desktopowe\\waga\\waga\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "waga\\MainWindow.xaml",
+              "ToolTip": "S:\\desktopowe\\waga\\waga\\MainWindow.xaml",
+              "RelativeToolTip": "waga\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-20T12:50:27.638Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "S:\\desktopowe\\waga\\waga\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "waga\\MainWindow.xaml.cs",
+              "ToolTip": "S:\\desktopowe\\waga\\waga\\MainWindow.xaml.cs",
+              "RelativeToolTip": "waga\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:18:48.062Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Oblicz.cs",
+              "DocumentMoniker": "S:\\desktopowe\\waga\\waga\\Oblicz.cs",
+              "RelativeDocumentMoniker": "waga\\Oblicz.cs",
+              "ToolTip": "S:\\desktopowe\\waga\\waga\\Oblicz.cs",
+              "RelativeToolTip": "waga\\Oblicz.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:30:13.471Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+﻿<Window x:Class="triggery.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:triggery"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="520" Width="900">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="200"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+
+        <GroupBox Header="Lewa strona - Triggery" Foreground="Red" FontSize="18" Grid.Column="0">
+            <StackPanel>
+                <RadioButton x:Name="opcja1lewa" Content="Opcja 1" GroupName="Lewa" FontSize="16"/>
+                <RadioButton x:Name="opcja2lewa" Content="Opcja 2" GroupName="Lewa" FontSize="16"/>
+                <RadioButton x:Name="opcja3lewa" Content="Opcja 3" GroupName="Lewa" FontSize="16"/>
+            </StackPanel>
+        </GroupBox>
+
+
+        <GroupBox Header="Prawa strona - Zdarzenia" Foreground="Red" FontSize="18" Grid.Column="1">
+            <StackPanel>
+                <RadioButton x:Name="opcja1prawa" Content="Opcja 1" Checked="Opcja1Prawa_Checked" GroupName="Prawa" FontSize="16"/>
+                <RadioButton x:Name="opcja2prawa" Content="Opcja 2" Checked="Opcja2Prawa_Checked" GroupName="Prawa" FontSize="16"/>
+                <RadioButton x:Name="opcja3prawa" Content="Opcja 3" Checked="Opcja3Prawa_Checked" GroupName="Prawa" FontSize="16"/>
+            </StackPanel>
+        </GroupBox>
+
+
+        <StackPanel Grid.Row="1" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,20,0,0">
+            <TextBlock x:Name="tekstLewy" Text="NO" Foreground="Red" FontSize="24" HorizontalAlignment="Center"/>
+            <Image x:Name="obrazekLewy" Width="340" Height="220" Source="obraz1.jpg"/>
+            <Button Content="Zmień obrazek" Width="340" Margin="0,10,0,0" Click="ZmienObrazekLewy"/>
+        </StackPanel>
+
+
+        <StackPanel Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,20,0,0">
+            <TextBlock x:Name="tekstPrawy" Text="NO" Foreground="Red" FontSize="24" HorizontalAlignment="Center"/>
+            <Image x:Name="obrazekPrawy" Width="340" Height="220" Source="obraz1.jpg"/>
+            <Button Content="Zmień obrazek" Width="340" Margin="0,10,0,0" Click="ZmienObrazekPrawy"/>
+        </StackPanel>
+
+
+
+        <Grid.Resources>
+            <Style TargetType="TextBlock">
+                <Style.Triggers>
+                    <DataTrigger Binding="{Binding IsChecked, ElementName=opcja1lewa}" Value="True">
+                        <Setter Property="Text" Value="Opcja 1"/>
+                        <Setter Property="Foreground" Value="Black"/>
+                    </DataTrigger>
+                    <DataTrigger Binding="{Binding IsChecked, ElementName=opcja2lewa}" Value="True">
+                        <Setter Property="Text" Value="Opcja 2"/>
+                        <Setter Property="Foreground" Value="Black"/>
+                    </DataTrigger>
+                    <DataTrigger Binding="{Binding IsChecked, ElementName=opcja3lewa}" Value="True">
+                        <Setter Property="Text" Value="Opcja 3"/>
+                        <Setter Property="Foreground" Value="Black"/>
+                    </DataTrigger>
+                </Style.Triggers>
+            </Style>
+        </Grid.Resources>
+    </Grid>
+</Window>

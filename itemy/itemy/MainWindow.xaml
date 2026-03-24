@@ -1,0 +1,32 @@
+﻿<Window x:Class="itemy.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:itemy"
+        mc:Ignorable="d"
+             Title="Imiona" Height="400" Width="600">
+
+    <Window.Resources>
+        <DataTemplate x:Key="ImieTemplate">
+            <Border Margin="5" Padding="10">
+                <TextBlock Text="{Binding Nazwa}" FontSize="20" Width="50" HorizontalAlignment="Center"/>
+                <Border.Style>
+                    <Style TargetType="Border">
+                        <Setter Property="Background" Value="LightGray"/>
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding Plec}" Value="M">
+                                <Setter Property="Background" Value="LightBlue"/>
+                            </DataTrigger>
+                            <DataTrigger Binding="{Binding Plec}" Value="K">
+                                <Setter Property="Background" Value="Pink" />
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </Border.Style>
+            </Border>
+        </DataTemplate>
+    </Window.Resources>
+
+    <ItemsControl ItemsSource="{Binding Imiona}" ItemTemplate="{StaticResource ImieTemplate}"/>
+</Window>

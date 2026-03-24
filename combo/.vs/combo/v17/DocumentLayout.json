@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\desktopowe\\combo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB36775-575E-46C5-84B6-1B4AE2FA052B}|combo\\combo.csproj|s:\\desktopowe\\combo\\combo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FAB36775-575E-46C5-84B6-1B4AE2FA052B}|combo\\combo.csproj|solutionrelative:combo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB36775-575E-46C5-84B6-1B4AE2FA052B}|combo\\combo.csproj|s:\\desktopowe\\combo\\combo\\zamowienie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAB36775-575E-46C5-84B6-1B4AE2FA052B}|combo\\combo.csproj|solutionrelative:combo\\zamowienie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB36775-575E-46C5-84B6-1B4AE2FA052B}|combo\\combo.csproj|s:\\desktopowe\\combo\\combo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAB36775-575E-46C5-84B6-1B4AE2FA052B}|combo\\combo.csproj|solutionrelative:combo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "S:\\desktopowe\\combo\\combo\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "combo\\MainWindow.xaml",
+              "ToolTip": "S:\\desktopowe\\combo\\combo\\MainWindow.xaml",
+              "RelativeToolTip": "combo\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T13:28:07.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Zamowienie.cs",
+              "DocumentMoniker": "S:\\desktopowe\\combo\\combo\\Zamowienie.cs",
+              "RelativeDocumentMoniker": "combo\\Zamowienie.cs",
+              "ToolTip": "S:\\desktopowe\\combo\\combo\\Zamowienie.cs",
+              "RelativeToolTip": "combo\\Zamowienie.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAADwv2oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:08:57.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "S:\\desktopowe\\combo\\combo\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "combo\\MainWindow.xaml.cs",
+              "ToolTip": "S:\\desktopowe\\combo\\combo\\MainWindow.xaml.cs",
+              "RelativeToolTip": "combo\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:02:09.963Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

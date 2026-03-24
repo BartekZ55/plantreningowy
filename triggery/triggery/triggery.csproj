@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="obraz1.jpg" />
+    <None Remove="obraz2.jpg" />
+    <None Remove="obraz3.jpg" />
+    <None Remove="obraz4.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="obraz1.jpg" />
+    <Resource Include="obraz2.jpg" />
+    <Resource Include="obraz3.jpg" />
+    <Resource Include="obraz4.jpg" />
+  </ItemGroup>
+
+</Project>

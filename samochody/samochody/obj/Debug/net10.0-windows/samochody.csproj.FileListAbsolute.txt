@@ -1,0 +1,9 @@
+S:\desktopowe\samochody\samochody\obj\Debug\net10.0-windows\MainWindow.g.cs
+S:\desktopowe\samochody\samochody\obj\Debug\net10.0-windows\WindowAuto.g.cs
+S:\desktopowe\samochody\samochody\obj\Debug\net10.0-windows\App.g.cs
+S:\desktopowe\samochody\samochody\obj\Debug\net10.0-windows\samochody_MarkupCompile.cache
+S:\desktopowe\samochody\samochody\obj\Debug\net10.0-windows\samochody_MarkupCompile.lref
+S:\desktopowe\samochody\samochody\obj\Debug\net10.0-windows\MainWindow.baml
+S:\desktopowe\samochody\samochody\obj\Debug\net10.0-windows\samochody.dll
+S:\desktopowe\samochody\samochody\obj\Debug\net10.0-windows\refint\samochody.dll
+S:\desktopowe\samochody\samochody\obj\Debug\net10.0-windows\samochody.pdb

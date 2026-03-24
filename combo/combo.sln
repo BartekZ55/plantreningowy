@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "combo", "combo\combo.csproj", "{FAB36775-575E-46C5-84B6-1B4AE2FA052B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FAB36775-575E-46C5-84B6-1B4AE2FA052B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FAB36775-575E-46C5-84B6-1B4AE2FA052B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FAB36775-575E-46C5-84B6-1B4AE2FA052B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FAB36775-575E-46C5-84B6-1B4AE2FA052B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {621A9DC0-53CC-4118-924E-7C1A417CFD09}
+	EndGlobalSection
+EndGlobal

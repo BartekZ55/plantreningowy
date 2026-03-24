@@ -1,0 +1,5 @@
+Poniedziałek;08:10;16:00;True
+Wtorek;07:00;16:00;False
+Środa;08:00;17:00;False
+Czwartek;08:00;16:00;True
+Piątek;08:00;16:00;True
